@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anshul &amp; Vishakha — Wedding Invitation</title>
+  <title>Aarav &amp; Shanaya — Wedding Invitation</title>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -323,9 +323,9 @@
     <div id="intro-header" class="relative z-10 px-6 mb-5 text-center pointer-events-none">
       <p class="font-hand-inv text-[16px]" style="color: #B4485F;">You Are Cordially Invited</p>
       <p class="font-display-inv mt-1 text-[30px] md:text-[34px] leading-tight" style="color: #3B2A25;">
-        <span class="block md:inline">Anshul</span>
+        <span class="block md:inline">Aarav</span>
         <svg class="block md:inline-block mx-auto md:mx-2 my-0.5 w-5 h-5 align-[-0.1em]"><use href="#cari-heart" /></svg>
-        <span class="block md:inline">Vishakha</span>
+        <span class="block md:inline">Shanaya</span>
       </p>
       <svg viewBox="0 0 200 16" class="mx-auto mt-1 w-36 h-3.5" aria-hidden="true">
         <path class="intro-brush" pathLength="1" d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#C9973F" stroke-width="2.6" stroke-linecap="round" />
@@ -345,7 +345,7 @@
           </svg>
           <div class="inner-pop absolute left-[23%] right-[23%] bottom-[5%] h-[62%] overflow-hidden arch-mask bg-[#FFF8EE]" style="transform-origin: 50% 100%; transform: scaleY(0);">
             <div class="absolute inset-0 arch-inner-feather">
-              <img src="images/caricature/hero.webp" alt="Anshul & Vishakha Caricature" class="w-full h-full object-cover object-bottom" onerror="this.style.display='none'" />
+              <img src="images/caricature/hero.webp" alt="Aarav & Shanaya Caricature" class="w-full h-full object-cover object-bottom" onerror="this.style.display='none'" />
             </div>
           </div>
         </div>
@@ -413,84 +413,88 @@
   <main id="main-invitation" class="w-full max-w-2xl mx-auto px-5 pb-16 space-y-0">
 
     <!-- 1. HERO COVER (Exact 100svh — Zero blank space below when scrolling!) -->
-    <section id="hero-cover-section" class="relative h-[100svh] -mx-5 overflow-hidden flex flex-col justify-between" style="background: #FFF8EE;">
-      <!-- Pastel Bloom Glow -->
-      <div class="absolute -inset-x-[10%] -top-[5%] h-[115%] pointer-events-none" style="background: radial-gradient(38% 24% at 22% 58%, rgba(205, 235, 221, 0.8), transparent 72%), radial-gradient(40% 26% at 78% 62%, rgba(246, 201, 208, 0.85), transparent 72%), radial-gradient(46% 20% at 50% 96%, rgba(251, 227, 160, 0.7), transparent 75%);"></div>
+    <!-- 1. PINNED HERO COVER (Arches peel away on scroll while Ganesh ji, Names & Hero Image stay stuck!) -->
+    <!-- 1. STICKY HERO COVER (Full width preserved, zero sideways shift, smooth reverse scroll) -->
+    <section id="hero-cover-section" class="relative h-[190svh] -mx-5">
+      <div class="sticky top-0 h-[100svh] w-full overflow-hidden flex flex-col justify-between" style="background: #FFF8EE;">
+        <!-- Pastel Bloom Glow -->
+        <div class="absolute -inset-x-[10%] -top-[5%] h-[115%] pointer-events-none" style="background: radial-gradient(38% 24% at 22% 58%, rgba(205, 235, 221, 0.8), transparent 72%), radial-gradient(40% 26% at 78% 62%, rgba(246, 201, 208, 0.85), transparent 72%), radial-gradient(46% 20% at 50% 96%, rgba(251, 227, 160, 0.7), transparent 75%);"></div>
 
-      <!-- Hero Couple on Scooter Illustration (Feathered & Blended so ZERO straight borders show!) -->
-      <div id="hero-art" class="absolute bottom-0 left-1/2 -translate-x-1/2 h-[66%] w-[min(92%,46svh)] pointer-events-none z-10">
-        <img src="images/caricature/hero.webp" alt="Anshul and Vishakha" class="hero-feather-blend w-full h-full object-cover object-bottom" onerror="this.style.display='none'" />
-      </div>
+        <!-- Hero Couple on Scooter Illustration (Stays centered & zooms slightly at the end) -->
+        <div id="hero-art" class="absolute bottom-0 left-1/2 -translate-x-1/2 h-[66%] w-[min(92%,46svh)] pointer-events-none z-10 will-change-transform" style="transform-origin: 50% 75%;">
+          <img src="images/caricature/hero.webp" alt="Aarav and Shanaya" class="hero-feather-blend w-full h-full object-cover object-bottom" onerror="this.style.display='none'" />
+        </div>
 
-      <!-- Ganesha Icon + Invocation + Compact Couple Names -->
-      <div id="hero-names" class="relative z-20 pt-[11svh] md:pt-[12svh] px-8 text-center">
-        <img src="images/001.svg" alt="Shree Ganesh" class="w-9 h-9 md:w-10 md:h-10 mx-auto mb-1 object-contain" />
-        <p class="font-serif text-[11px] md:text-xs tracking-wide" style="color: #B4485F;">|| Shree Ganeshaya Namah ||</p>
-        <p class="font-hand-inv mt-1 text-[13px] md:text-[15px]" style="color: #B4485F;">Together With Their Families</p>
-        <h1 class="font-display-inv mt-0.5 leading-[1.06] text-[25px] md:text-[31px]" style="color: #3B2A25;">
-          <span class="block">Anshul</span>
-          <span class="block my-0.5 leading-none">
-            <svg class="inline-block w-3.5 h-3.5"><use href="#cari-heart" /></svg>
+        <!-- Ganesha Icon + Invocation + Couple Names (Stays centered & stuck) -->
+        <div id="hero-names" class="relative z-20 pt-[11svh] md:pt-[12svh] px-8 text-center will-change-transform">
+          <img src="images/001.svg" alt="Shree Ganesh" class="w-9 h-9 md:w-10 md:h-10 mx-auto mb-1 object-contain" />
+          <p class="font-serif text-[11px] md:text-xs tracking-wide" style="color: #B4485F;">|| Shree Ganeshaya Namah ||</p>
+          <p class="font-hand-inv mt-1 text-[13px] md:text-[15px]" style="color: #B4485F;">Together With Their Families</p>
+          <h1 class="font-display-inv mt-0.5 leading-[1.06] text-[25px] md:text-[31px]" style="color: #3B2A25;">
+            <span class="block">Aarav</span>
+            <span class="block my-0.5 leading-none">
+              <svg class="inline-block w-3.5 h-3.5"><use href="#cari-heart" /></svg>
+            </span>
+            <span class="block">Shanaya</span>
+          </h1>
+          <svg viewBox="0 0 200 16" class="mx-auto mt-1 w-28 md:w-32 h-3" aria-hidden="true">
+            <path d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#C9973F" stroke-width="2.6" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <!-- 3 Layered Scalloped Arches (Peel outward 1-by-1 with fading opacity) -->
+        <div class="absolute inset-0 pointer-events-none z-10" aria-hidden="true">
+          <div id="hero-arch-back" class="absolute inset-0 w-full h-full will-change-transform" style="transform-origin: 50% 62%;">
+            <svg viewBox="0 0 100 180" preserveAspectRatio="none" class="w-full h-full">
+              <path d="M-2 -2H102V182H-2Z M12 182L12 51A5.63 5.63 0 0 1 13.97 41.82A5.35 5.35 0 0 1 19.15 34.56A5.49 5.49 0 0 1 26.44 29.03A5.53 5.53 0 0 1 34.74 25.04A5.17 5.17 0 0 1 42.96 22.43A4.31 4.31 0 0 1 50 21A4.31 4.31 0 0 1 57.04 22.43A5.17 5.17 0 0 1 65.26 25.04A5.53 5.53 0 0 1 73.56 29.03A5.49 5.49 0 0 1 80.85 34.56A5.35 5.35 0 0 1 86.03 41.82A5.63 5.63 0 0 1 88 51L88 182Z" fill="#FBE3A0" fill-rule="evenodd" />
+              <path d="M12 182L12 51A5.63 5.63 0 0 1 13.97 41.82A5.35 5.35 0 0 1 19.15 34.56A5.49 5.49 0 0 1 26.44 29.03A5.53 5.53 0 0 1 34.74 25.04A5.17 5.17 0 0 1 42.96 22.43A4.31 4.31 0 0 1 50 21A4.31 4.31 0 0 1 57.04 22.43A5.17 5.17 0 0 1 65.26 25.04A5.53 5.53 0 0 1 73.56 29.03A5.49 5.49 0 0 1 80.85 34.56A5.35 5.35 0 0 1 86.03 41.82A5.63 5.63 0 0 1 88 51L88 182" fill="none" stroke="#3B2A25" stroke-width="0.35" opacity="0.55" />
+            </svg>
+          </div>
+          <div id="hero-arch-mid" class="absolute inset-0 w-full h-full will-change-transform" style="transform-origin: 50% 62%;">
+            <svg viewBox="0 0 100 180" preserveAspectRatio="none" class="w-full h-full">
+              <path d="M-2 -2H102V182H-2Z M7.5 182L7.5 44A5.66 5.66 0 0 1 9.7 34.82A5.57 5.57 0 0 1 15.5 27.56A5.91 5.91 0 0 1 23.65 22.03A6.06 6.06 0 0 1 32.94 18.04A5.73 5.73 0 0 1 42.13 15.43A4.8 4.8 0 0 1 50 14A4.8 4.8 0 0 1 57.87 15.43A5.73 5.73 0 0 1 67.06 18.04A6.06 6.06 0 0 1 76.35 22.03A5.91 5.91 0 0 1 84.5 27.56A5.57 5.57 0 0 1 90.3 34.82A5.66 5.66 0 0 1 92.5 44L92.5 182Z" fill="#CDEBDD" fill-rule="evenodd" />
+              <path d="M7.5 182L7.5 44A5.66 5.66 0 0 1 9.7 34.82A5.57 5.57 0 0 1 15.5 27.56A5.91 5.91 0 0 1 23.65 22.03A6.06 6.06 0 0 1 32.94 18.04A5.73 5.73 0 0 1 42.13 15.43A4.8 4.8 0 0 1 50 14A4.8 4.8 0 0 1 57.87 15.43A5.73 5.73 0 0 1 67.06 18.04A6.06 6.06 0 0 1 76.35 22.03A5.91 5.91 0 0 1 84.5 27.56A5.57 5.57 0 0 1 90.3 34.82A5.66 5.66 0 0 1 92.5 44L92.5 182" fill="none" stroke="#3B2A25" stroke-width="0.35" opacity="0.55" />
+            </svg>
+          </div>
+          <div id="hero-arch-front" class="absolute inset-0 w-full h-full will-change-transform" style="transform-origin: 50% 62%;">
+            <svg viewBox="0 0 100 180" preserveAspectRatio="none" class="w-full h-full">
+              <path d="M-2 -2H102V182H-2Z M3.5 182L3.5 37A5.7 5.7 0 0 1 5.91 27.82A5.78 5.78 0 0 1 12.25 20.56A6.3 6.3 0 0 1 21.17 15.03A6.55 6.55 0 0 1 31.33 11.04A6.24 6.24 0 0 1 41.39 8.43A5.24 5.24 0 0 1 50 7A5.24 5.24 0 0 1 58.61 8.43A6.24 6.24 0 0 1 68.67 11.04A6.55 6.55 0 0 1 78.83 15.03A6.3 6.3 0 0 1 87.75 20.56A5.78 5.78 0 0 1 94.09 27.82A5.7 5.7 0 0 1 96.5 37L96.5 182Z" fill="#F6C9D0" fill-rule="evenodd" />
+              <path d="M3.5 182L3.5 37A5.7 5.7 0 0 1 5.91 27.82A5.78 5.78 0 0 1 12.25 20.56A6.3 6.3 0 0 1 21.17 15.03A6.55 6.55 0 0 1 31.33 11.04A6.24 6.24 0 0 1 41.39 8.43A5.24 5.24 0 0 1 50 7A5.24 5.24 0 0 1 58.61 8.43A6.24 6.24 0 0 1 68.67 11.04A6.55 6.55 0 0 1 78.83 15.03A6.3 6.3 0 0 1 87.75 20.56A5.78 5.78 0 0 1 94.09 27.82A5.7 5.7 0 0 1 96.5 37L96.5 182" fill="none" stroke="#3B2A25" stroke-width="0.35" opacity="0.55" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Top Toran inside Hero Container -->
+        <div id="hero-toran" class="absolute -top-1 inset-x-0 w-full pointer-events-none z-20 will-change-transform">
+          <svg viewBox="0 0 360 96" class="w-full" aria-hidden="true"><use href="#cari-toran-unit" /></svg>
+        </div>
+
+        <!-- Save The Date Hanging Tag -->
+        <div id="hero-tag" class="absolute left-[3.5%] top-[3.5%] z-30 pointer-events-none will-change-transform">
+          <div class="cari-tag-swing flex flex-col items-center">
+            <span class="block w-px h-4 bg-[#3B2A25]"></span>
+            <span class="relative block px-2.5 pt-1 pb-0.5 text-center" style="background: #FFFDF8; border: 1.5px solid #3B2A25; border-radius: 10px 10px 12px 12px; box-shadow: #FBE3A0 3px 4px 0px;">
+              <span class="absolute -top-[5px] left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-[#FFF8EE] border-[1.5px] border-[#3B2A25]"></span>
+              <span class="font-hand-inv block text-[10px] leading-tight" style="color: #B4485F;">Save the date</span>
+              <span class="font-display-inv block text-[13px] leading-tight whitespace-nowrap" style="color: #3B2A25;">26 Jan 2027</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Floating Petals -->
+        <div class="absolute inset-0 pointer-events-none z-20" aria-hidden="true">
+          <span class="cari-parallax-float absolute w-2.5 h-3.5" data-speed="-30" style="left: 8%; top: 70%; background: #F6C9D0; border-radius: 60% 40%; border: 1px solid rgba(59, 42, 37, 0.35); transform: rotate(20deg);"></span>
+          <span class="cari-parallax-float absolute w-2.5 h-3.5" data-speed="25" style="left: 86%; top: 52%; background: #EFA234; border-radius: 60% 40%; border: 1px solid rgba(59, 42, 37, 0.35); transform: rotate(-30deg);"></span>
+          <span class="cari-parallax-float absolute w-2.5 h-3.5" data-speed="-20" style="left: 18%; top: 38%; background: #CDEBDD; border-radius: 60% 40%; border: 1px solid rgba(59, 42, 37, 0.35); transform: rotate(50deg);"></span>
+          <span class="cari-parallax-float absolute w-2.5 h-3.5" data-speed="20" style="left: 92%; top: 30%; background: #FBE3A0; border-radius: 60% 40%; border: 1px solid rgba(59, 42, 37, 0.35); transform: rotate(70deg);"></span>
+        </div>
+
+        <!-- Scroll Hint -->
+        <div id="hero-scroll-hint" class="relative z-30 pb-[3.5svh] text-center pointer-events-none">
+          <span class="font-hand-inv inline-block px-3.5 py-0.5 rounded-full text-[15px]" style="color: #3B2A25; background: rgba(255, 248, 238, 0.9);">
+            Scroll to Explore ↓
           </span>
-          <span class="block">Vishakha</span>
-        </h1>
-        <svg viewBox="0 0 200 16" class="mx-auto mt-1 w-28 md:w-32 h-3" aria-hidden="true">
-          <path d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#C9973F" stroke-width="2.6" stroke-linecap="round" />
-        </svg>
-      </div>
-
-      <!-- 3 Layered Scalloped Arches (Scale outward smoothly as you scroll past Hero) -->
-      <div class="absolute inset-0 pointer-events-none z-10" aria-hidden="true">
-        <div id="hero-arch-back" class="absolute inset-0 w-full h-full" style="transform-origin: 50% 62%;">
-          <svg viewBox="0 0 100 180" preserveAspectRatio="none" class="w-full h-full">
-            <path d="M-2 -2H102V182H-2Z M12 182L12 51A5.63 5.63 0 0 1 13.97 41.82A5.35 5.35 0 0 1 19.15 34.56A5.49 5.49 0 0 1 26.44 29.03A5.53 5.53 0 0 1 34.74 25.04A5.17 5.17 0 0 1 42.96 22.43A4.31 4.31 0 0 1 50 21A4.31 4.31 0 0 1 57.04 22.43A5.17 5.17 0 0 1 65.26 25.04A5.53 5.53 0 0 1 73.56 29.03A5.49 5.49 0 0 1 80.85 34.56A5.35 5.35 0 0 1 86.03 41.82A5.63 5.63 0 0 1 88 51L88 182Z" fill="#FBE3A0" fill-rule="evenodd" />
-            <path d="M12 182L12 51A5.63 5.63 0 0 1 13.97 41.82A5.35 5.35 0 0 1 19.15 34.56A5.49 5.49 0 0 1 26.44 29.03A5.53 5.53 0 0 1 34.74 25.04A5.17 5.17 0 0 1 42.96 22.43A4.31 4.31 0 0 1 50 21A4.31 4.31 0 0 1 57.04 22.43A5.17 5.17 0 0 1 65.26 25.04A5.53 5.53 0 0 1 73.56 29.03A5.49 5.49 0 0 1 80.85 34.56A5.35 5.35 0 0 1 86.03 41.82A5.63 5.63 0 0 1 88 51L88 182" fill="none" stroke="#3B2A25" stroke-width="0.35" opacity="0.55" />
-          </svg>
         </div>
-        <div id="hero-arch-mid" class="absolute inset-0 w-full h-full" style="transform-origin: 50% 62%;">
-          <svg viewBox="0 0 100 180" preserveAspectRatio="none" class="w-full h-full">
-            <path d="M-2 -2H102V182H-2Z M7.5 182L7.5 44A5.66 5.66 0 0 1 9.7 34.82A5.57 5.57 0 0 1 15.5 27.56A5.91 5.91 0 0 1 23.65 22.03A6.06 6.06 0 0 1 32.94 18.04A5.73 5.73 0 0 1 42.13 15.43A4.8 4.8 0 0 1 50 14A4.8 4.8 0 0 1 57.87 15.43A5.73 5.73 0 0 1 67.06 18.04A6.06 6.06 0 0 1 76.35 22.03A5.91 5.91 0 0 1 84.5 27.56A5.57 5.57 0 0 1 90.3 34.82A5.66 5.66 0 0 1 92.5 44L92.5 182Z" fill="#CDEBDD" fill-rule="evenodd" />
-            <path d="M7.5 182L7.5 44A5.66 5.66 0 0 1 9.7 34.82A5.57 5.57 0 0 1 15.5 27.56A5.91 5.91 0 0 1 23.65 22.03A6.06 6.06 0 0 1 32.94 18.04A5.73 5.73 0 0 1 42.13 15.43A4.8 4.8 0 0 1 50 14A4.8 4.8 0 0 1 57.87 15.43A5.73 5.73 0 0 1 67.06 18.04A6.06 6.06 0 0 1 76.35 22.03A5.91 5.91 0 0 1 84.5 27.56A5.57 5.57 0 0 1 90.3 34.82A5.66 5.66 0 0 1 92.5 44L92.5 182" fill="none" stroke="#3B2A25" stroke-width="0.35" opacity="0.55" />
-          </svg>
-        </div>
-        <div id="hero-arch-front" class="absolute inset-0 w-full h-full" style="transform-origin: 50% 62%;">
-          <svg viewBox="0 0 100 180" preserveAspectRatio="none" class="w-full h-full">
-            <path d="M-2 -2H102V182H-2Z M3.5 182L3.5 37A5.7 5.7 0 0 1 5.91 27.82A5.78 5.78 0 0 1 12.25 20.56A6.3 6.3 0 0 1 21.17 15.03A6.55 6.55 0 0 1 31.33 11.04A6.24 6.24 0 0 1 41.39 8.43A5.24 5.24 0 0 1 50 7A5.24 5.24 0 0 1 58.61 8.43A6.24 6.24 0 0 1 68.67 11.04A6.55 6.55 0 0 1 78.83 15.03A6.3 6.3 0 0 1 87.75 20.56A5.78 5.78 0 0 1 94.09 27.82A5.7 5.7 0 0 1 96.5 37L96.5 182Z" fill="#F6C9D0" fill-rule="evenodd" />
-            <path d="M3.5 182L3.5 37A5.7 5.7 0 0 1 5.91 27.82A5.78 5.78 0 0 1 12.25 20.56A6.3 6.3 0 0 1 21.17 15.03A6.55 6.55 0 0 1 31.33 11.04A6.24 6.24 0 0 1 41.39 8.43A5.24 5.24 0 0 1 50 7A5.24 5.24 0 0 1 58.61 8.43A6.24 6.24 0 0 1 68.67 11.04A6.55 6.55 0 0 1 78.83 15.03A6.3 6.3 0 0 1 87.75 20.56A5.78 5.78 0 0 1 94.09 27.82A5.7 5.7 0 0 1 96.5 37L96.5 182" fill="none" stroke="#3B2A25" stroke-width="0.35" opacity="0.55" />
-          </svg>
-        </div>
-      </div>
-
-      <!-- Top Toran inside Hero Container -->
-      <div id="hero-toran" class="absolute -top-1 inset-x-0 w-full pointer-events-none z-20">
-        <svg viewBox="0 0 360 96" class="w-full" aria-hidden="true"><use href="#cari-toran-unit" /></svg>
-      </div>
-
-      <!-- Save The Date Hanging Tag -->
-      <div class="absolute left-[3.5%] top-[3.5%] z-30 pointer-events-none">
-        <div class="cari-tag-swing flex flex-col items-center">
-          <span class="block w-px h-4 bg-[#3B2A25]"></span>
-          <span class="relative block px-2.5 pt-1 pb-0.5 text-center" style="background: #FFFDF8; border: 1.5px solid #3B2A25; border-radius: 10px 10px 12px 12px; box-shadow: #FBE3A0 3px 4px 0px;">
-            <span class="absolute -top-[5px] left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-[#FFF8EE] border-[1.5px] border-[#3B2A25]"></span>
-            <span class="font-hand-inv block text-[10px] leading-tight" style="color: #B4485F;">Save the date</span>
-            <span class="font-display-inv block text-[13px] leading-tight whitespace-nowrap" style="color: #3B2A25;">19 Apr 2028</span>
-          </span>
-        </div>
-      </div>
-
-      <!-- Floating Petals -->
-      <div class="absolute inset-0 pointer-events-none z-20" aria-hidden="true">
-        <span class="cari-parallax-float absolute w-2.5 h-3.5" data-speed="-30" style="left: 8%; top: 70%; background: #F6C9D0; border-radius: 60% 40%; border: 1px solid rgba(59, 42, 37, 0.35); transform: rotate(20deg);"></span>
-        <span class="cari-parallax-float absolute w-2.5 h-3.5" data-speed="25" style="left: 86%; top: 52%; background: #EFA234; border-radius: 60% 40%; border: 1px solid rgba(59, 42, 37, 0.35); transform: rotate(-30deg);"></span>
-        <span class="cari-parallax-float absolute w-2.5 h-3.5" data-speed="-20" style="left: 18%; top: 38%; background: #CDEBDD; border-radius: 60% 40%; border: 1px solid rgba(59, 42, 37, 0.35); transform: rotate(50deg);"></span>
-        <span class="cari-parallax-float absolute w-2.5 h-3.5" data-speed="20" style="left: 92%; top: 30%; background: #FBE3A0; border-radius: 60% 40%; border: 1px solid rgba(59, 42, 37, 0.35); transform: rotate(70deg);"></span>
-      </div>
-
-      <!-- Scroll Hint -->
-      <div id="hero-scroll-hint" class="relative z-30 pb-[3.5svh] text-center pointer-events-none">
-        <span class="font-hand-inv inline-block px-3.5 py-0.5 rounded-full text-[15px]" style="color: #3B2A25; background: rgba(255, 248, 238, 0.9);">
-          Scroll to Explore ↓
-        </span>
       </div>
     </section>
 
@@ -512,7 +516,7 @@
     <section id="couple-section" class="pt-16 md:pt-24">
       <div class="text-center px-6 gsap-section">
         <p class="font-hand-inv text-[16px]" style="color: #B4485F;">Meet the two of us</p>
-        <h2 class="font-display-inv mt-0.5 leading-[1.12] text-[clamp(1.9rem,8vw,2.75rem)]" style="color: #3B2A25;">Anshul &amp; Vishakha</h2>
+        <h2 class="font-display-inv mt-0.5 leading-[1.12] text-[clamp(1.9rem,8vw,2.75rem)]" style="color: #3B2A25;">Aarav &amp; Shanaya</h2>
         <svg viewBox="0 0 200 16" class="mx-auto mt-1 w-28 h-3.5"><path class="gsap-brush-draw" d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#C9973F" stroke-width="2.6" stroke-linecap="round" /></svg>
       </div>
 
@@ -520,10 +524,10 @@
         <div class="polaroid-left" style="transform: rotate(-4deg);">
           <figure class="relative block w-full bg-white p-2 pb-2.5 md:p-2.5" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(205, 235, 221, 0.88);"></span>
-            <img src="images/groom.png" alt="Anshul" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img src="images/groom.webp" alt="Aarav" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
             <figcaption class="pt-2 text-center">
-              <span class="font-hand-inv block text-[17px] md:text-lg leading-tight" style="color: #3B2A25;">Anshul</span>
-              <span class="block text-[11px] leading-snug mt-0.5" style="color: #7A6258;">S/o Mr. Mukesh &amp; Mrs. Archana</span>
+              <span class="font-hand-inv block text-[17px] md:text-lg leading-tight" style="color: #3B2A25;">Aarav</span>
+              <span class="block text-[11px] leading-snug mt-0.5" style="color: #7A6258;">S/o Mr. Ramesh &amp; Mrs. Sunita Sharma</span>
             </figcaption>
           </figure>
         </div>
@@ -531,10 +535,10 @@
         <div class="polaroid-right" style="transform: rotate(3.5deg);">
           <figure class="relative block w-full bg-white p-2 pb-2.5 md:p-2.5" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(251, 227, 160, 0.88);"></span>
-            <img src="images/bride.jpg" alt="Vishakha" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img src="images/bride.webp" alt="Shanaya" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
             <figcaption class="pt-2 text-center">
-              <span class="font-hand-inv block text-[17px] md:text-lg leading-tight" style="color: #3B2A25;">Vishakha</span>
-              <span class="block text-[11px] leading-snug mt-0.5" style="color: #7A6258;">D/o Mr. Hanuman Prasad &amp; Mrs. Krishna Devi</span>
+              <span class="font-hand-inv block text-[17px] md:text-lg leading-tight" style="color: #3B2A25;">Shanaya</span>
+              <span class="block text-[11px] leading-snug mt-0.5" style="color: #7A6258;">D/o Mr. Vijay &amp; Mrs. Rekha Malhotra</span>
             </figcaption>
           </figure>
         </div>
@@ -549,7 +553,7 @@
     <section id="calendar-section" class="pt-16 md:pt-24">
       <div class="text-center px-6 gsap-section">
         <p class="font-hand-inv text-[16px]" style="color: #B4485F;">Mark your calendar</p>
-        <h2 class="font-display-inv mt-0.5 leading-[1.12] text-[clamp(1.9rem,8vw,2.75rem)]" style="color: #3B2A25;">April 2028</h2>
+        <h2 class="font-display-inv mt-0.5 leading-[1.12] text-[clamp(1.9rem,8vw,2.75rem)]" style="color: #3B2A25;">January 2027</h2>
         <svg viewBox="0 0 200 16" class="mx-auto mt-1 w-28 h-3.5"><path class="gsap-brush-draw" d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#C9973F" stroke-width="2.6" stroke-linecap="round" /></svg>
       </div>
 
@@ -566,16 +570,14 @@
             <span class="py-1.5"></span><span class="py-1.5"></span><span class="py-1.5"></span><span class="py-1.5"></span><span class="py-1.5"></span>
             <span class="py-1.5">1</span><span class="py-1.5">2</span><span class="py-1.5">3</span><span class="py-1.5">4</span><span class="py-1.5">5</span><span class="py-1.5">6</span><span class="py-1.5">7</span>
             <span class="py-1.5">8</span><span class="py-1.5">9</span><span class="py-1.5">10</span><span class="py-1.5">11</span><span class="py-1.5">12</span><span class="py-1.5">13</span><span class="py-1.5">14</span>
-            <span class="py-1.5">15</span><span class="py-1.5">16</span><span class="py-1.5">17</span><span class="py-1.5">18</span>
+            <span class="py-1.5">15</span><span class="py-1.5">16</span><span class="py-1.5">17</span><span class="py-1.5">18</span><span class="py-1.5">19</span><span class="py-1.5">20</span><span class="py-1.5">21</span>
+            <span class="py-1.5">22</span><span class="py-1.5">23</span><span class="py-1.5">24</span><span class="py-1.5">25</span>
             <span class="relative py-1.5 font-bold text-[#B4485F]">
-              19
+              26
               <svg viewBox="0 0 60 54" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-10 pointer-events-none">
                 <path id="cal-26-heart" d="M30 50S4 34 4 17C4 8 11 3 18 4c6 1 9 6 12 10 3-4 6-9 12-10 7-1 14 4 14 13 0 17-26 33-26 33z" fill="none" stroke="#B4485F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </span>
-            <span class="py-1.5">20</span><span class="py-1.5">21</span>
-            <span class="py-1.5">22</span><span class="py-1.5">23</span><span class="py-1.5">24</span><span class="py-1.5">25</span>
-            <span class="py-1.5">26</span>
             <span class="py-1.5">27</span><span class="py-1.5">28</span><span class="py-1.5">29</span><span class="py-1.5">30</span><span class="py-1.5">31</span>
           </div>
         </div>
@@ -625,7 +627,7 @@
           <div class="relative pl-12 pr-5 py-6" style="background: repeating-linear-gradient(#FFFDF8 0px, #FFFDF8 31px, #E6D6C4 31px, #E6D6C4 32px); border: 1.5px solid #3B2A25; border-radius: 6px; box-shadow: #F6C9D0 5px 6px 0px;">
             <span class="absolute top-0 bottom-0 left-8 w-px" style="background: rgba(180, 72, 95, 0.6);"></span>
             <p class="font-hand-inv text-[17px] md:text-lg leading-[32px]" style="color: #3B2A25;">
-              Met during a summer afternoon in Pahar Ganj's computer classes, bonded over chai and shared conversations, and eventually realized that their paths were meant to run side-by-side forever.
+              Met during a winter afternoon in London, bonded over chai and shared conversations, and eventually realized that their paths were meant to run side-by-side forever.
             </p>
             <svg class="absolute -bottom-4 -right-3 w-10 h-10 rotate-12"><use href="#cari-heart" /></svg>
           </div>
@@ -678,12 +680,12 @@
               <svg viewBox="0 0 200 16" class="mt-0.5 w-24 h-3"><path class="gsap-brush-draw" d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#B4485F" stroke-width="2.6" stroke-linecap="round" /></svg>
               <div class="organic-box mt-4 p-5" style="background: #FFFDF8; box-shadow: #F0AEBB 5px 6px 0px;">
                 <div class="space-y-2.5 text-[14px]">
-                  <div class="flex items-center gap-2.5"><span class="text-[#B4485F]">📅</span><span>April 15, 2028 · <strong>11:00 AM</strong></span></div>
+                  <div class="flex items-center gap-2.5"><span class="text-[#B4485F]">📅</span><span>January 25, 2027 · <strong>11:00 AM</strong></span></div>
                   <div class="flex items-start gap-2.5"><span class="text-[#B4485F]">📍</span><span>The Marigold Gardens, Umaid Bhawan Palace</span></div>
                   <div class="flex items-center gap-2.5"><span class="text-[#B4485F]">👗</span><span>Festive Yellow &amp; Mustard Attire</span></div>
                 </div>
                 <p class="font-hand-inv mt-3 pt-3 text-[16px] leading-snug border-t border-dashed" style="color: #7A6258; border-color: rgba(59, 42, 37, 0.25);">
-                  Drench Anshul and Vishakha in auspicious turmeric and dance under marigold canopies as the celebrations begin.
+                  Drench Aarav and Shanaya in auspicious turmeric and dance under marigold canopies as the celebrations begin.
                 </p>
                 <a href="https://maps.google.com/?q=Umaid+Bhawan+Palace+Jodhpur" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 text-[13px] font-semibold rounded-full transition-transform active:scale-95" style="background: #F6C9D0; color: #3B2A25; border: 1.5px solid #3B2A25; box-shadow: #3B2A25 2px 3px 0px;">
                   🧭 Get directions
@@ -699,10 +701,34 @@
             <path d="M50 0C50 20 82 20 82 40S18 70 18 86 50 104 50 120" fill="none" stroke="#FFFDF8" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke" />
             <path class="cari-road-path" d="M50 0C50 20 82 20 82 40S18 70 18 86 50 104 50 120" fill="none" stroke="#7A6258" stroke-width="1.6" stroke-dasharray="6 7" stroke-linecap="round" vector-effect="non-scaling-stroke" />
           </svg>
-          <div class="road-scooter absolute left-0 top-0 w-[4.5rem] will-change-transform">
-            <div class="scooter-flip w-full">
-              <svg class="w-full"><use href="#cari-scooter-svg" /></svg>
-            </div>
+          <div class="cari-scooter road-scooter absolute left-0 top-0 w-[4.5rem] -ml-9 -mt-12 will-change-transform">
+            <svg viewBox="0 0 124 86" class="w-full" aria-hidden="true">
+              <g class="cari-wheel">
+                <circle cx="30" cy="70" r="11" fill="#5E4B44" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <circle cx="30" cy="70" r="4.2" fill="#D9D2C6" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <path d="M30 60v20M20 70h20" stroke="#D9D2C6" stroke-width="1.1"></path>
+              </g>
+              <g class="cari-wheel">
+                <circle cx="96" cy="70" r="11" fill="#5E4B44" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <circle cx="96" cy="70" r="4.2" fill="#D9D2C6" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <path d="M96 60v20M86 70h20" stroke="#D9D2C6" stroke-width="1.1"></path>
+              </g>
+              <path d="M12 64c-1-17 11-27 28-27h12c7 0 10 5 10 11v16z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M60 64h26v-7H60z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M84 66c1-9 6-14 12-14s12 5 13 14z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M82 62c5-13 6-30 3-44h9c4 17 3 33-2 46z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M26 37c0-5 4-8 9-8h19c5 0 6 4 4 8z" fill="#B4485F" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M80 18h20" fill="none" stroke="#3B2A25" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M95 18l3-7" fill="none" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <circle cx="99" cy="9" r="3" fill="#FFF3C4" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+              <circle cx="92" cy="25" r="4.2" fill="#FFF3C4" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+              <circle cx="84" cy="30" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="85.5" cy="37" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="86.5" cy="44" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="87" cy="51" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <path d="M16 46L10 20" stroke="#3B2A25" stroke-width="1.2" stroke-linecap="round"></path>
+              <path d="M10 21s-4.6-2.6-5.8-5.3C3.2 13.4 4.6 11 6.7 11.2c1.3.1 2.3 1 3 1.9.2.3.4.3.6 0 .7-1 1.7-1.8 3-1.9 2.2-.1 3.4 2.2 2.4 4.4-1.3 2.8-5.7 5.4-5.7 5.4z" fill="#F6C9D0" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></path>
+            </svg>
           </div>
         </div>
 
@@ -733,7 +759,7 @@
               <svg viewBox="0 0 200 16" class="mt-0.5 w-24 h-3"><path class="gsap-brush-draw" d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#3F8A73" stroke-width="2.6" stroke-linecap="round" /></svg>
               <div class="organic-box mt-4 p-5" style="background: #FFFDF8; box-shadow: #A9DCC6 5px 6px 0px;">
                 <div class="space-y-2.5 text-[14px]">
-                  <div class="flex items-center gap-2.5"><span class="text-[#3F8A73]">📅</span><span>April 16, 2028 · <strong>04:00 PM</strong></span></div>
+                  <div class="flex items-center gap-2.5"><span class="text-[#3F8A73]">📅</span><span>January 25, 2027 · <strong>04:00 PM</strong></span></div>
                   <div class="flex items-start gap-2.5"><span class="text-[#3F8A73]">📍</span><span>The Courtyard, Umaid Bhawan Palace</span></div>
                   <div class="flex items-center gap-2.5"><span class="text-[#3F8A73]">👗</span><span>Vibrant Greens &amp; Floral Hues</span></div>
                 </div>
@@ -754,10 +780,34 @@
             <path d="M50 0C50 20 82 20 82 40S18 70 18 86 50 104 50 120" fill="none" stroke="#FFFDF8" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke" />
             <path class="cari-road-path" d="M50 0C50 20 82 20 82 40S18 70 18 86 50 104 50 120" fill="none" stroke="#7A6258" stroke-width="1.6" stroke-dasharray="6 7" stroke-linecap="round" vector-effect="non-scaling-stroke" />
           </svg>
-          <div class="road-scooter absolute left-0 top-0 w-[4.5rem] will-change-transform">
-            <div class="scooter-flip w-full">
-              <svg class="w-full"><use href="#cari-scooter-svg" /></svg>
-            </div>
+          <div class="cari-scooter road-scooter absolute left-0 top-0 w-[4.5rem] -ml-9 -mt-12 will-change-transform">
+            <svg viewBox="0 0 124 86" class="w-full" aria-hidden="true">
+              <g class="cari-wheel">
+                <circle cx="30" cy="70" r="11" fill="#5E4B44" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <circle cx="30" cy="70" r="4.2" fill="#D9D2C6" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <path d="M30 60v20M20 70h20" stroke="#D9D2C6" stroke-width="1.1"></path>
+              </g>
+              <g class="cari-wheel">
+                <circle cx="96" cy="70" r="11" fill="#5E4B44" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <circle cx="96" cy="70" r="4.2" fill="#D9D2C6" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <path d="M96 60v20M86 70h20" stroke="#D9D2C6" stroke-width="1.1"></path>
+              </g>
+              <path d="M12 64c-1-17 11-27 28-27h12c7 0 10 5 10 11v16z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M60 64h26v-7H60z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M84 66c1-9 6-14 12-14s12 5 13 14z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M82 62c5-13 6-30 3-44h9c4 17 3 33-2 46z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M26 37c0-5 4-8 9-8h19c5 0 6 4 4 8z" fill="#B4485F" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M80 18h20" fill="none" stroke="#3B2A25" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M95 18l3-7" fill="none" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <circle cx="99" cy="9" r="3" fill="#FFF3C4" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+              <circle cx="92" cy="25" r="4.2" fill="#FFF3C4" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+              <circle cx="84" cy="30" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="85.5" cy="37" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="86.5" cy="44" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="87" cy="51" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <path d="M16 46L10 20" stroke="#3B2A25" stroke-width="1.2" stroke-linecap="round"></path>
+              <path d="M10 21s-4.6-2.6-5.8-5.3C3.2 13.4 4.6 11 6.7 11.2c1.3.1 2.3 1 3 1.9.2.3.4.3.6 0 .7-1 1.7-1.8 3-1.9 2.2-.1 3.4 2.2 2.4 4.4-1.3 2.8-5.7 5.4-5.7 5.4z" fill="#F6C9D0" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></path>
+            </svg>
           </div>
         </div>
 
@@ -788,7 +838,7 @@
               <svg viewBox="0 0 200 16" class="mt-0.5 w-24 h-3"><path class="gsap-brush-draw" d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#94650F" stroke-width="2.6" stroke-linecap="round" /></svg>
               <div class="organic-box mt-4 p-5" style="background: #FFFDF8; box-shadow: #F6CF6E 5px 6px 0px;">
                 <div class="space-y-2.5 text-[14px]">
-                  <div class="flex items-center gap-2.5"><span class="text-[#94650F]">📅</span><span>April 17, 2028 · <strong>07:30 PM</strong></span></div>
+                  <div class="flex items-center gap-2.5"><span class="text-[#94650F]">📅</span><span>January 25, 2027 · <strong>07:30 PM</strong></span></div>
                   <div class="flex items-start gap-2.5"><span class="text-[#94650F]">📍</span><span>Grand Courtyard, Umaid Bhawan Palace</span></div>
                   <div class="flex items-center gap-2.5"><span class="text-[#94650F]">👗</span><span>Indo-Western Glitz &amp; Glamour</span></div>
                 </div>
@@ -809,10 +859,34 @@
             <path d="M50 0C50 20 82 20 82 40S18 70 18 86 50 104 50 120" fill="none" stroke="#FFFDF8" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke" />
             <path class="cari-road-path" d="M50 0C50 20 82 20 82 40S18 70 18 86 50 104 50 120" fill="none" stroke="#7A6258" stroke-width="1.6" stroke-dasharray="6 7" stroke-linecap="round" vector-effect="non-scaling-stroke" />
           </svg>
-          <div class="road-scooter absolute left-0 top-0 w-[4.5rem] will-change-transform">
-            <div class="scooter-flip w-full">
-              <svg class="w-full"><use href="#cari-scooter-svg" /></svg>
-            </div>
+          <div class="cari-scooter road-scooter absolute left-0 top-0 w-[4.5rem] -ml-9 -mt-12 will-change-transform">
+            <svg viewBox="0 0 124 86" class="w-full" aria-hidden="true">
+              <g class="cari-wheel">
+                <circle cx="30" cy="70" r="11" fill="#5E4B44" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <circle cx="30" cy="70" r="4.2" fill="#D9D2C6" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <path d="M30 60v20M20 70h20" stroke="#D9D2C6" stroke-width="1.1"></path>
+              </g>
+              <g class="cari-wheel">
+                <circle cx="96" cy="70" r="11" fill="#5E4B44" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <circle cx="96" cy="70" r="4.2" fill="#D9D2C6" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <path d="M96 60v20M86 70h20" stroke="#D9D2C6" stroke-width="1.1"></path>
+              </g>
+              <path d="M12 64c-1-17 11-27 28-27h12c7 0 10 5 10 11v16z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M60 64h26v-7H60z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M84 66c1-9 6-14 12-14s12 5 13 14z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M82 62c5-13 6-30 3-44h9c4 17 3 33-2 46z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M26 37c0-5 4-8 9-8h19c5 0 6 4 4 8z" fill="#B4485F" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M80 18h20" fill="none" stroke="#3B2A25" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M95 18l3-7" fill="none" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <circle cx="99" cy="9" r="3" fill="#FFF3C4" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+              <circle cx="92" cy="25" r="4.2" fill="#FFF3C4" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+              <circle cx="84" cy="30" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="85.5" cy="37" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="86.5" cy="44" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="87" cy="51" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <path d="M16 46L10 20" stroke="#3B2A25" stroke-width="1.2" stroke-linecap="round"></path>
+              <path d="M10 21s-4.6-2.6-5.8-5.3C3.2 13.4 4.6 11 6.7 11.2c1.3.1 2.3 1 3 1.9.2.3.4.3.6 0 .7-1 1.7-1.8 3-1.9 2.2-.1 3.4 2.2 2.4 4.4-1.3 2.8-5.7 5.4-5.7 5.4z" fill="#F6C9D0" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></path>
+            </svg>
           </div>
         </div>
 
@@ -843,12 +917,12 @@
               <svg viewBox="0 0 200 16" class="mt-0.5 w-24 h-3"><path class="gsap-brush-draw" d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#6E4FA0" stroke-width="2.6" stroke-linecap="round" /></svg>
               <div class="organic-box mt-4 p-5" style="background: #FFFDF8; box-shadow: #CDB9EC 5px 6px 0px;">
                 <div class="space-y-2.5 text-[14px]">
-                  <div class="flex items-center gap-2.5"><span class="text-[#6E4FA0]">📅</span><span>April 19, 2028 · <strong>04:30 PM</strong></span></div>
+                  <div class="flex items-center gap-2.5"><span class="text-[#6E4FA0]">📅</span><span>January 26, 2027 · <strong>04:30 PM</strong></span></div>
                   <div class="flex items-start gap-2.5"><span class="text-[#6E4FA0]">📍</span><span>Central Mandap, Palace Lawns</span></div>
                   <div class="flex items-center gap-2.5"><span class="text-[#6E4FA0]">👗</span><span>Traditional Royal Indian Wear</span></div>
                 </div>
                 <p class="font-hand-inv mt-3 pt-3 text-[16px] leading-snug border-t border-dashed" style="color: #7A6258; border-color: rgba(59, 42, 37, 0.25);">
-                  Join us under the stars as Anshul and Vishakha take their seven sacred vows around the holy fire to unite as one.
+                  Join us under the stars as Aarav and Shanaya take their seven sacred vows around the holy fire to unite as one.
                 </p>
                 <a href="https://maps.google.com/?q=Umaid+Bhawan+Palace+Jodhpur" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 text-[13px] font-semibold rounded-full transition-transform active:scale-95" style="background: #E3D7F3; color: #3B2A25; border: 1.5px solid #3B2A25; box-shadow: #3B2A25 2px 3px 0px;">
                   🧭 Get directions
@@ -864,10 +938,34 @@
             <path d="M50 0C50 20 82 20 82 40S18 70 18 86 50 104 50 120" fill="none" stroke="#FFFDF8" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke" />
             <path class="cari-road-path" d="M50 0C50 20 82 20 82 40S18 70 18 86 50 104 50 120" fill="none" stroke="#7A6258" stroke-width="1.6" stroke-dasharray="6 7" stroke-linecap="round" vector-effect="non-scaling-stroke" />
           </svg>
-          <div class="road-scooter absolute left-0 top-0 w-[4.5rem] will-change-transform">
-            <div class="scooter-flip w-full">
-              <svg class="w-full"><use href="#cari-scooter-svg" /></svg>
-            </div>
+          <div class="cari-scooter road-scooter absolute left-0 top-0 w-[4.5rem] -ml-9 -mt-12 will-change-transform">
+            <svg viewBox="0 0 124 86" class="w-full" aria-hidden="true">
+              <g class="cari-wheel">
+                <circle cx="30" cy="70" r="11" fill="#5E4B44" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <circle cx="30" cy="70" r="4.2" fill="#D9D2C6" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <path d="M30 60v20M20 70h20" stroke="#D9D2C6" stroke-width="1.1"></path>
+              </g>
+              <g class="cari-wheel">
+                <circle cx="96" cy="70" r="11" fill="#5E4B44" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <circle cx="96" cy="70" r="4.2" fill="#D9D2C6" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+                <path d="M96 60v20M86 70h20" stroke="#D9D2C6" stroke-width="1.1"></path>
+              </g>
+              <path d="M12 64c-1-17 11-27 28-27h12c7 0 10 5 10 11v16z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M60 64h26v-7H60z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M84 66c1-9 6-14 12-14s12 5 13 14z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M82 62c5-13 6-30 3-44h9c4 17 3 33-2 46z" fill="#FBE3A0" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M26 37c0-5 4-8 9-8h19c5 0 6 4 4 8z" fill="#B4485F" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M80 18h20" fill="none" stroke="#3B2A25" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path>
+              <path d="M95 18l3-7" fill="none" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+              <circle cx="99" cy="9" r="3" fill="#FFF3C4" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></circle>
+              <circle cx="92" cy="25" r="4.2" fill="#FFF3C4" stroke="#3B2A25" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></circle>
+              <circle cx="84" cy="30" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="85.5" cy="37" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="86.5" cy="44" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <circle cx="87" cy="51" r="2.8" fill="#EFA234" stroke="#B9701A" stroke-width=".7"></circle>
+              <path d="M16 46L10 20" stroke="#3B2A25" stroke-width="1.2" stroke-linecap="round"></path>
+              <path d="M10 21s-4.6-2.6-5.8-5.3C3.2 13.4 4.6 11 6.7 11.2c1.3.1 2.3 1 3 1.9.2.3.4.3.6 0 .7-1 1.7-1.8 3-1.9 2.2-.1 3.4 2.2 2.4 4.4-1.3 2.8-5.7 5.4-5.7 5.4z" fill="#F6C9D0" stroke="#3B2A25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"></path>
+            </svg>
           </div>
         </div>
 
@@ -898,7 +996,7 @@
               <svg viewBox="0 0 200 16" class="mt-0.5 w-24 h-3"><path class="gsap-brush-draw" d="M4 10c30-6 62-7 96-3 24 3 50 3 92-5-26 9-60 12-96 9" fill="none" stroke="#A84E26" stroke-width="2.6" stroke-linecap="round" /></svg>
               <div class="organic-box mt-4 p-5" style="background: #FFFDF8; box-shadow: #F5B994 5px 6px 0px;">
                 <div class="space-y-2.5 text-[14px]">
-                  <div class="flex items-center gap-2.5"><span class="text-[#A84E26]">📅</span><span>April 22, 2028 · <strong>08:00 PM</strong></span></div>
+                  <div class="flex items-center gap-2.5"><span class="text-[#A84E26]">📅</span><span>January 27, 2027 · <strong>08:00 PM</strong></span></div>
                   <div class="flex items-start gap-2.5"><span class="text-[#A84E26]">📍</span><span>Durbar Hall, Umaid Bhawan Palace</span></div>
                   <div class="flex items-center gap-2.5"><span class="text-[#A84E26]">👗</span><span>Formal Suits &amp; Cocktail Gowns</span></div>
                 </div>
@@ -925,56 +1023,56 @@
 
       <div id="gallery-grid" class="mt-10 grid grid-cols-2 gap-5 md:gap-8 max-w-xl mx-auto">
         <div class="gallery-col-left space-y-6">
-          <button type="button" onclick="openLightbox('images/couple-potrait.jpg')" class="-rotate-3 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-potrait.webp')" class="-rotate-3 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(246, 201, 208, 0.9);"></span>
-            <img loading="lazy" src="images/couple-potrait.jpg" alt="Memory 1" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-potrait.webp" alt="Memory 1" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
-          <button type="button" onclick="openLightbox('images/couple-landscape-2.jpg')" class="-rotate-1 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-landscape-2.webp')" class="-rotate-1 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(251, 227, 160, 0.9);"></span>
-            <img loading="lazy" src="images/couple-landscape-2.jpg" alt="Memory 2" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-landscape-2.webp" alt="Memory 2" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
-          <button type="button" onclick="openLightbox('images/couple-landscape-3.jpg')" class="-rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-landscape-3.webp')" class="-rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(246, 201, 208, 0.9);"></span>
-            <img loading="lazy" src="images/couple-landscape-3.jpg" alt="Memory 3" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-landscape-3.webp" alt="Memory 3" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
-          <button type="button" onclick="openLightbox('images/couple-udaipur-boat.jpg')" class="-rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-udaipur-boat.webp')" class="-rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(251, 227, 160, 0.9);"></span>
-            <img loading="lazy" src="images/couple-udaipur-boat.jpg" alt="Memory 4" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-udaipur-boat.webp" alt="Memory 4" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
-          <button type="button" onclick="openLightbox('images/couple-udaipur-bazaar.jpg')" class="-rotate-3 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-udaipur-bazaar.webp')" class="-rotate-3 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(246, 201, 208, 0.9);"></span>
-            <img loading="lazy" src="images/couple-udaipur-bazaar.jpg" alt="Memory 5" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-udaipur-bazaar.webp" alt="Memory 5" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
           <button type="button" onclick="openLightbox('images/couple-udaipur-haveli.webp')" class="-rotate-1 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(251, 227, 160, 0.9);"></span>
-            <img loading="lazy" src="images/couple-udaipur-haveli.jpg" alt="Memory 6" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-udaipur-haveli.webp" alt="Memory 6" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
         </div>
 
         <div class="gallery-col-right space-y-6 pt-10">
-          <button type="button" onclick="openLightbox('images/couple-landscape-1.jpg')" class="rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-landscape-1.webp')" class="rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(205, 235, 221, 0.9);"></span>
-            <img loading="lazy" src="images/couple-landscape-1.jpg" alt="Memory 7" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-landscape-1.webp" alt="Memory 7" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
-          <button type="button" onclick="openLightbox('images/couple-potrait-1.jpg')" class="rotate-3 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-potrait-1.webp')" class="rotate-3 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(227, 215, 243, 0.9);"></span>
-            <img loading="lazy" src="images/couple-potrait-1.jpg" alt="Memory 8" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-potrait-1.webp" alt="Memory 8" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
-          <button type="button" onclick="openLightbox('images/couple-landscape-4.jpg')" class="rotate-1 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-landscape-4.webp')" class="rotate-1 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(205, 235, 221, 0.9);"></span>
-            <img loading="lazy" src="images/couple-landscape-4.jpg" alt="Memory 9" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-landscape-4.webp" alt="Memory 9" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
-          <button type="button" onclick="openLightbox('images/couple-udaipur-rooftop.jpg')" class="rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-udaipur-rooftop.webp')" class="rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(227, 215, 243, 0.9);"></span>
-            <img loading="lazy" src="images/couple-udaipur-rooftop.jpg" alt="Memory 10" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-udaipur-rooftop.webp" alt="Memory 10" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
-          <button type="button" onclick="openLightbox('images/couple-udaipur-hilltop.jpg')" class="rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-udaipur-hilltop.webp')" class="rotate-2 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(205, 235, 221, 0.9);"></span>
-            <img loading="lazy" src="images/couple-udaipur-hilltop.jpg" alt="Memory 11" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-udaipur-hilltop.webp" alt="Memory 11" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
-          <button type="button" onclick="openLightbox('images/couple-udaipur-ghat.jpg')" class="rotate-3 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
+          <button type="button" onclick="openLightbox('images/couple-udaipur-ghat.webp')" class="rotate-3 hover:rotate-0 transition-transform duration-300 relative block w-full bg-white p-2 pb-4" style="border: 1.5px solid #3B2A25; box-shadow: rgba(59, 42, 37, 0.13) 4px 5px 0px;">
             <span class="washi-tape absolute h-6 w-16 -top-3 left-1/2 -translate-x-1/2 -rotate-3" style="background: rgba(227, 215, 243, 0.9);"></span>
-            <img loading="lazy" src="images/couple-udaipur-ghat.jpg" alt="Memory 12" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
+            <img loading="lazy" src="images/couple-udaipur-ghat.webp" alt="Memory 12" class="block w-full aspect-[4/5] object-cover bg-stone-100" />
           </button>
         </div>
       </div>
@@ -1070,22 +1168,26 @@
       </div>
     </section>
 
-    <!-- 10. WEDDING HASHTAG -->
+<!-- 10. WEDDING HASHTAG -->
     <section class="pt-16 md:pt-24 text-center gsap-section">
       <p class="text-[10px] tracking-[0.3em] uppercase font-semibold" style="color: #B4485F;">Share the moments</p>
-      <h2 class="mt-3 font-serif font-light tracking-wide text-[clamp(1.75rem,7vw,3rem)]" style="color: #3B2A25;">#AnshulWedsVishakha</h2>
+      <h2 class="mt-3 font-serif font-light tracking-wide [overflow-wrap:anywhere] text-[clamp(1.75rem,7vw,3rem)]" style="color: #3B2A25;">#Aarav<wbr>Weds<wbr>Shanaya</h2>
       <p class="font-hand-inv mt-2 text-[15px] max-w-sm mx-auto" style="color: #7A6258;">
         Tag your photos and stories so we can relive every moment.
       </p>
-      <div class="mt-6">
-        <button id="copy-hashtag-btn" type="button" class="inline-flex items-center justify-center gap-2 min-w-[13.5rem] px-5 py-3 text-[11px] font-bold tracking-[0.12em] uppercase cursor-pointer text-white transition-transform active:scale-95" style="background: #B4485F;">
-          📋 <span id="copy-hashtag-text">Copy hashtag</span>
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5">
+        <button id="copy-hashtag-btn" type="button" class="inline-flex items-center justify-center gap-2 min-w-[13.5rem] px-5 py-3 text-[11px] font-bold tracking-[0.12em] uppercase cursor-pointer transition-transform active:scale-95" style="background: rgb(180, 72, 95); color: rgb(255, 255, 255);">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy w-3.5 h-3.5" aria-hidden="true">
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+          </svg>
+          <span id="copy-hashtag-text">Copy hashtag</span>
         </button>
       </div>
     </section>
 
     <!-- 11. MULTI-STEP INTERACTIVE RSVP -->
-    <section id="invite-rsvp" class="organic-box p-7 md:p-12 space-y-8 mt-16 md:mt-24 scroll-mt-6 gsap-section" style="background: #FFFDF8; box-shadow: #FBE3A0 6px 7px 0px;">
+    <section id="invite-rsvp" class="organic-box p-7 md:p-12 space-y-8 !mt-16 md:!mt-24 scroll-mt-6 gsap-section" style="background: #FFFDF8; box-shadow: #FBE3A0 6px 7px 0px;">
       <div class="text-center space-y-2">
         <p class="text-[10px] tracking-[0.3em] uppercase font-semibold" style="color: #B4485F;">RSVP</p>
         <h2 class="font-serif text-2xl md:text-3xl font-light" style="color: #3B2A25;">Will You Be Joining Us?</h2>
@@ -1179,7 +1281,7 @@
             <input type="text" id="guest-song" placeholder="Which song will get you on the dance floor?" class="w-full p-3 text-sm bg-transparent border border-[#EED9C8] focus:outline-none focus:border-[#B4485F]" />
           </div>
           <div>
-            <label class="block text-xs uppercase tracking-wider font-semibold mb-1">Note for Anshul &amp; Vishakha</label>
+            <label class="block text-xs uppercase tracking-wider font-semibold mb-1">Note for Aarav &amp; Shanaya</label>
             <textarea id="guest-note" rows="3" placeholder="Write your blessings..." class="w-full p-3 text-sm bg-transparent border border-[#EED9C8] focus:outline-none focus:border-[#B4485F]"></textarea>
           </div>
           <div class="flex gap-3 pt-2">
@@ -1199,7 +1301,7 @@
     <!-- 12. FOOTER FINALE WITH SCROLLING SCOOTER -->
     <footer id="footer-finale" class="relative pt-16 pb-6 overflow-hidden text-center">
       <p class="font-display-inv leading-tight text-[clamp(1.8rem,8vw,2.6rem)]" style="color: #3B2A25;">See you at the shaadi!</p>
-      <p class="font-hand-inv mt-1 text-[17px]" style="color: #B4485F;">with love, Anshul &amp; Vishakha</p>
+      <p class="font-hand-inv mt-1 text-[17px]" style="color: #B4485F;">with love, Aarav &amp; Shanaya</p>
 
       <div class="relative mt-6 h-24" aria-hidden="true">
         <div class="absolute inset-x-0 bottom-3 border-t-2 border-dashed" style="border-color: rgba(122, 98, 88, 0.4);"></div>
@@ -1466,17 +1568,24 @@
         scrollTrigger: {
           trigger: '#hero-cover-section',
           start: 'top top',
-          end: 'bottom top',
-          scrub: 0.4,
+          end: 'bottom bottom',
+          scrub: 0.5,
         }
       });
       heroTl
-        .to('#hero-scroll-hint', { opacity: 0, y: 12, duration: 0.25 }, 0)
-        .to('#hero-arch-front', { scale: 1.48, duration: 1 }, 0)
-        .to('#hero-arch-mid', { scale: 1.32, duration: 1 }, 0)
-        .to('#hero-arch-back', { scale: 1.18, duration: 1 }, 0)
-        .to('#hero-names', { y: -25, duration: 1 }, 0)
-        .to('#hero-art', { y: 20, scale: 1.04, duration: 1 }, 0);
+        // 1. Pehle dheere se Mala aur Tag upar jayenge (0.00 -> 0.32)
+        .to('#hero-scroll-hint', { opacity: 0, y: 12, duration: 0.18 }, 0)
+        .to('#hero-toran', { y: -115, opacity: 0, duration: 0.34, ease: 'power1.inOut' }, 0)
+        .to('#hero-tag', { y: -115, opacity: 0, duration: 0.34, ease: 'power1.inOut' }, 0.04)
+
+        // 2. Phir teeno Arches 1-by-1 bahar zoom honge aur jaate-jaate opacity kam hogi
+        .to('#hero-arch-front', { scale: 2.25, opacity: 0, duration: 0.32, ease: 'power1.in' }, 0.24)
+        .to('#hero-arch-mid', { scale: 2.05, opacity: 0, duration: 0.32, ease: 'power1.in' }, 0.42)
+        .to('#hero-arch-back', { scale: 1.88, opacity: 0, duration: 0.32, ease: 'power1.in' }, 0.60)
+
+        // 3. Last scroll beat par main hero image thodi si zoom hogi (Ganesh ji & Names center mein hi stuck)
+        .to('#hero-names', { y: -6, duration: 0.35, ease: 'power1.out' }, 0.72)
+        .to('#hero-art', { scale: 1.13, y: -6, duration: 0.35, ease: 'power1.out' }, 0.72);
 
       // B. Section Headings & Slap Cards
       gsap.utils.toArray('.gsap-section').forEach((sec) => {
@@ -1605,37 +1714,69 @@
       });
 
       // I. Exact S-Curve Winding Road Scooter MotionPath Animation
+      // I. Exact S-Curve Winding Road Scooter (Matches real site path, flip & spinning tyres)
       gsap.utils.toArray('.cari-road').forEach((road) => {
-        const sc = road.querySelector('.road-scooter');
-        const flipEl = road.querySelector('.scooter-flip');
+        const sc = road.querySelector('.cari-scooter');
         const roadPath = road.querySelector('.cari-road-path');
         const wheels = road.querySelectorAll('.cari-wheel');
+        const totalLen = roadPath.getTotalLength();
+        let facing = 1;
 
-        const roadTl = gsap.timeline({
+        function updateScooterOnRoad(progress) {
+          const W = road.clientWidth || 304;
+          const H = road.clientHeight || 144;
+          const dist = progress * totalLen;
+          const pt = roadPath.getPointAtLength(dist);
+
+          const p1 = roadPath.getPointAtLength(Math.max(0, dist - 2));
+          const p2 = roadPath.getPointAtLength(Math.min(totalLen, dist + 2));
+          const dx = (p2.x - p1.x) * (W / 100);
+          const dy = (p2.y - p1.y) * (H / 120);
+
+          // Left ya right direction ke hisaab se scooter ko mirror karein
+          if (dx > 0.35) facing = 1;
+          else if (dx < -0.35) facing = -1;
+
+          // Road ke slope ke hisaab se natural angle (start aur end par 0 deg)
+          const horizFactor = Math.min(1, Math.abs(dx) / 5);
+          const rawAngle = facing === 1
+            ? Math.atan2(dy, dx) * (180 / Math.PI)
+            : Math.atan2(-dy, -dx) * (180 / Math.PI);
+          const rot = gsap.utils.clamp(-32, 32, rawAngle * horizFactor);
+
+          gsap.set(sc, {
+            x: (pt.x / 100) * W,
+            y: (pt.y / 120) * H,
+            rotation: rot,
+            scaleX: facing,
+            scaleY: 1,
+            transformOrigin: '50% 85%'
+          });
+
+          // Dono tyres (rear: 30 70, front: 96 70) ko scroll ke saath rotate karein
+          wheels.forEach((wheel, idx) => {
+            gsap.set(wheel, {
+              rotation: progress * 1080,
+              svgOrigin: idx === 0 ? '30 70' : '96 70'
+            });
+          });
+        }
+
+        updateScooterOnRoad(0);
+        const state = { progress: 0 };
+        window.addEventListener('resize', () => updateScooterOnRoad(state.progress));
+
+        gsap.to(state, {
+          progress: 1,
+          ease: 'none',
           scrollTrigger: {
             trigger: road,
-            start: 'top 85%',
-            end: 'bottom 20%',
-            scrub: 0.35,
-          }
+            start: 'top 84%',
+            end: 'bottom 22%',
+            scrub: 0.3,
+          },
+          onUpdate: () => updateScooterOnRoad(state.progress)
         });
-
-        roadTl
-          .to(sc, {
-            motionPath: {
-              path: roadPath,
-              align: roadPath,
-              alignOrigin: [0.5, 0.82],
-              autoRotate: true,
-            },
-            ease: 'none',
-            onUpdate: function () {
-              const rot = gsap.getProperty(sc, 'rotation');
-              const norm = ((rot % 360) + 360) % 360;
-              flipEl.style.transform = (norm > 95 && norm < 265) ? 'scaleY(-1)' : 'scaleY(1)';
-            }
-          }, 0)
-          .to(wheels, { rotation: 1080, ease: 'none' }, 0);
       });
 
       // J. Dual-Column Opposite Parallax Gallery
@@ -1669,7 +1810,7 @@
     /* -----------------------------------------------------------
        4. LIVE COUNTDOWN, HASHTAG COPY, RSVP & LIGHTBOX
     ------------------------------------------------------------ */
-    const weddingDate = new Date('2028-04-19T16:30:00').getTime();
+    const weddingDate = new Date('2027-01-26T16:30:00').getTime();
     function updateCountdown() {
       const diff = Math.max(0, weddingDate - Date.now());
       document.getElementById('cd-days').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
@@ -1681,7 +1822,7 @@
     setInterval(updateCountdown, 1000);
 
     document.getElementById('copy-hashtag-btn').addEventListener('click', () => {
-      navigator.clipboard.writeText('#AnshulWedsVishakha').then(() => {
+      navigator.clipboard.writeText('#AaravWedsShanaya').then(() => {
         const label = document.getElementById('copy-hashtag-text');
         label.textContent = 'Copied!';
         setTimeout(() => (label.textContent = 'Copy hashtag'), 2000);
